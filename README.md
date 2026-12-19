@@ -1,5 +1,7 @@
 # PC-10035 · No exceptional interior label
 
+**Quantitative extension.** [Time regularity in the disk](gevrey/README.md) · [29-page paper](gevrey/proof.pdf) · [Critical logarithmic question](gevrey/endpoint.md) · [Additional prior-art note](gevrey/context.md). The note includes an earlier DataCite abstract reporting a sharp exponent of two and bounded-vessel non-analyticity; see it also when reading the earlier work here.
+
 **Disk supplement.** [One Euler flow, almost every label](ae/README.md) ([paper](ae/proof.pdf)) gives a simultaneous assertion for each fixed Borel probability on the closed disk, and a nowhere real analytic path for area-almost every label for generic continuous vorticity. The following original paper treats fixed interior labels in general smooth vessels.
 
 Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), solvers. Equal contributions (50% each): supervision and computing resources.

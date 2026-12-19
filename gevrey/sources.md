@@ -1,0 +1,9 @@
+# Context and inputs
+
+- [Khesin, Misiołek and Shnirelman](https://arxiv.org/abs/2205.01143v2), Remark 6.2: the bounded-curl analyticity and sharpness questions. [Drivas and Elgindi](https://arxiv.org/abs/2203.17221v2), Remark 2.7 and Theorem 2.12: question, well-posedness and transport. We use classical smooth Euler theory and uniqueness in the bounded-curl class.
+- [Sueur](https://arxiv.org/abs/1004.1718v1), Theorem 1 and Lemma 7: trajectory smoothness and div-curl estimates. Our estimate replaces the high-exponent cost with a weighted oscillation argument on the disk.
+- [Latocca and Zodji](https://arxiv.org/abs/2612.23978v1), Remark 1.5, Theorem 1.12 and §7: announced Gevrey estimate, torus non-analyticity, stationary cross, imaginary-time transformation and polynomial category strategy.
+- [Zixuan He, DataCite abstract](https://api.datacite.org/dois/10.5281/zenodo.24871483), *Sharp time Gevrey order two for planar Yudovich trajectories*. See the prior-art note on p. 3. We did not obtain the removed text and do not use its estimates as lemmas.
+- [Denis Titov #3364](https://github.com/OpenRSI-Foundation/physics-commons/issues/3364) for the disk, and [our review #3380](https://github.com/OpenRSI-Foundation/physics-commons/issues/3380) for the explicit static formula used in the numerical checks. [Our #3384](https://github.com/OpenRSI-Foundation/physics-commons/issues/3384) covers single labels in smooth vessels. The [earlier disk supplement](https://github.com/DelicateNorman/euler-interior-jets/blob/4f6aaa0e3d6817cb774410e9a897ac5965debb04/ae/proof.pdf), pp. 4–14, supplies the passive test, localization and simultaneous-probe strategy for unquantified divergence.
+
+The quantitative growth and type arguments here are self-contained modulo the stated standard facts. We do not deduce the sharpness of any larger gauge, arbitrary-domain simultaneous conclusion or a new verdict on another author's proof.

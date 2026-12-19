@@ -1,0 +1,44 @@
+python3 -B submission/tangent.py
+Two exact recursions agree through order 101
+7 pole ratio 1.0014470766409
+13 pole ratio 0.97829417486779
+25 pole ratio 0.99515215545601
+51 pole ratio 0.99895213067097
+101 pole ratio 0.99974574855767
+exit 0
+
+python3 -B submission/upper.py
+disk kernel identity, normalized Neumann correction, both Hessian wall terms OK
+maximum sum ij/(i+j) at 192 leaves: 1088/3
+7140 exponent triples; both product costs checked
+difference-leaf splits with reserve: 9670
+exit 0
+
+python3 -B submission/nodes.py
+n 5 bits 1300 prediction [-0.06702253 +/- 2.10e-9] + [-0.009574647 +/- 1.57e-10]j rel difference [6.340843e-30 +/- 4.28e-37]
+n 7 bits 1710 prediction [-0.009467781 +/- 1.24e-10] + [-0.001352540 +/- 1.26e-10]j rel difference [6.116076e-43 +/- 2.84e-51]
+n 11 bits 2200 prediction [-0.0005151577 +/- 4.64e-11] + [-7.359396e-5 +/- 3.77e-12]j rel difference [1.368809e-70 +/- 3.84e-77]
+n 11 bits 2600 prediction [-0.0005151577 +/- 4.64e-11] + [-7.359396e-5 +/- 3.77e-12]j rel difference [1.368809e-70 +/- 3.84e-77]
+n 17 bits 3100 prediction [-2.105965e-5 +/- 2.60e-12] + [-3.008521e-6 +/- 5.86e-14]j rel difference [1.110190e-108 +/- 7.45e-117]
+limit polynomial, higher precision, observer motion and reversed sign controls OK
+exit 0
+
+python3 -B submission/finite.py submission/example.json
+{"finite_order_certified": 6, "budget": "1219/1428", "vector": ["-744133687349345056786930682639/7105406829768801264300952224006144000000000", "5899081616575812309268730708599/71054068297688012643009522240061440000000000"], "squared": "90172658383835981012699728596270990752129335368594374252974901/5048680621652512674860669507130272922764439354306627627692854974873600000000000000000000"}
+exit 0
+
+python3 -B submission/controls.py
+rejected one-order threshold
+rejected norm budget
+rejected order
+rejected positive ratio
+rejected coefficient
+rejected coefficient
+rejected fields
+rejected one-order threshold
+incompatible flux rejected, differential rotations match through order 9
+assembled nonlinear jets verified; three last-order mutations rejected
+exit 0
+
+python3 -B render.py
+exit 0
