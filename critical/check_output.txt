@@ -1,0 +1,43 @@
+python3 -B submission/angular.py
+order 12 beta 3*I/2 last -59049/8192 lower mode seen True
+order 10 beta -24/25 - 7*I/25 last -2114245277767/38146972656250 - 1587598983828*I/19073486328125 lower mode seen True
+order 9 beta 0 last 0 lower mode seen True
+order 8 beta 0 last 0 lower mode seen False
+Cartesian moments, higher mode, sign and factor controls passed
+exit 0
+
+python3 -B submission/disk.py
+1 full response / local prediction: 0.5 0.9 0.97058824 0.99230769 0.99805447
+2 full response / local prediction: 0.0 0.54545455 0.83809524 0.95489244 0.98839467
+3 full response / local prediction: 0.05 0.43846154 0.7664533 0.93068475 0.98183733
+4 full response / local prediction: 0.01880952 0.32696625 0.68876539 0.90281099 0.97413261
+5 full response / local prediction: 0.01140519 0.24022678 0.61025584 0.87152647 0.96521252
+complete cancellation at n=2, q=0; all final ratios > 0.96
+exit 0
+
+python3 -B submission/compare.py
+matched 1 0 ratio 1/2
+matched 1 1 ratio 2/3
+matched 1 2 ratio 3/4
+matched 2 0 ratio 0
+matched 2 1 ratio 1/10
+matched 2 2 ratio 1/5
+matched 3 0 ratio 1/20
+matched 3 1 ratio 11/100
+matched 3 2 ratio 191/1120
+exit 0
+
+python3 -B submission/nodes.py
+1 moment controls passed; norm <= 12
+2 moment controls passed; norm <= 144
+3 moment controls passed; norm <= 1728
+8 moment controls passed; norm <= 429981696
+16 moment controls passed; norm <= 184884258895036416
+32 moment controls passed; norm <= 34182189187166852111368841966125056
+64 moment controls passed; norm <= 1168422057627266461843148138873451659428421700563161428957815831003136
+22192 extreme step/shift cases
+ceiling and harmonic lower comparison through 256
+exit 0
+
+python3 -B render.py
+exit 0
