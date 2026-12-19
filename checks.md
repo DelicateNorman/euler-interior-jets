@@ -1,0 +1,16 @@
+# Audit and reproducibility
+
+[Main argument](submission/proof.md) · [Observed output](check_output.txt)
+
+These checks supplement the proof. No simulation of a single smooth or discontinuous field could establish the residual statement.
+
+1. [Signed scaling and periods](submission/walls.py). For the disk, split the Green function multiplied by $2\pi$ into $\log|Z-W|-\log|1-Z\bar W|$. Test the boundary identity, divergences and curls symbolically. Check the first two scale derivatives of physical velocity at a separated pair, both about the center and about $(2/5,-1/3)$. A sign reversal fails. In an annulus use thirteen radial vorticities $r^j$. Compute the inner circulation of the Dirichlet stream independently by a boundary derivative and by integrating against $\log r/\log h$ for inner radius $h$. Adding the compensating azimuthal field cancels the clockwise circulation and leaves the curl intact; omitting that field fails already at $h=1/2$.
+2. [Order accounting](submission/orders.py). An unbounded knapsack computation over the possible child orders, allowing every forest within the order budget, checks the two tree estimates independently. At order 96 the largest total order is 4751 and the largest node count is 191 (different optimizations). Also check 48 affine extractions with a background and one omitted node, and the complex Chebyshev estimate and derivatives through degree 160 by monomial recurrence.
+3. [Contour](submission/contour.py). On a piecewise smooth moving contour use a field whose Cauchy integral is known. Check convergence on two real samples and a complex one at 30 and 55 decimal digits. Reversing orientation fails. This is a model test; the actual proof assumes no Lipschitz continuity of the flow in labels at complex times.
+4. [Exit](submission/exit.py). Independently transform a harmonic perturbation with both time parities. Breaking the interchange identity loses reality and a nonharmonic term loses separation. Test the resulting model using only the leading singular law $F(z)=2z\log(z)/\pi$ and integrate the log-radius equation with angle as independent variable, at two tolerances. The scaled exits approach $\pi^2/8$, as expected from the angular estimate. No identification of the unknown harmonic field of the limiting Euler flow with the model is used.
+
+### Proof checks
+
+A single uniform-in-order estimate on the smooth physical data at time zero would not imply equality with their Taylor series. The proof transfers the bound to the plane first and only then restarts at every real time. Conversely a positive jet radius in a Baire ball need not be uniform; the sets in the argument impose one integer bound before using Baire. The harmonic remainder is analytic in spatial variables for real time, which by itself implies nothing about analytic time dependence. The real and complex estimates on the contour sums supply that missing implication. The reflection, time reversal and finite displacement are needed only for the compact plane test; the vessel need not have any isometries.
+
+The statement concerns fixed interior labels, a fixed initial time and the indicated norm topologies. It does not assert an explicit continuous counterexample, residuality in a stronger norm, or a single datum with divergent series at every point.

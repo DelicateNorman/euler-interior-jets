@@ -1,0 +1,30 @@
+python3 -B submission/walls.py
+disk: free/image, center and eccentric jets, signed dilation OK
+13 annulus source moments: inner periods and harmonic correction OK
+exit 0
+
+python3 -B submission/orders.py
+root order 96: worst total order and node count 4751 191
+48 affine leading coefficients; dropped node detected for each
+Chebyshev derivative and complex majorant through degree 160
+exit 0
+
+python3 -B submission/contour.py
+30 -0.12 scaled errors 2.825 2.8285 2.8296 2.8301 2.8302
+30 0.08 scaled errors 3.4244 3.4265 3.4268 3.4268 3.4268
+30 (0.02 + 0.08j) scaled errors 3.2696 3.2708 3.2707 3.2706 3.2704
+55 -0.12 scaled errors 2.825 2.8285 2.8296 2.8301 2.8302
+55 0.08 scaled errors 3.4244 3.4265 3.4268 3.4268 3.4268
+55 (0.02 + 0.08j) scaled errors 3.2696 3.2708 3.2707 3.2706 3.2704
+exit 0
+
+python3 -B submission/exit.py
+pulled correction -h**2*p**2/2 - h**2*q**2/2 + h*p**4/2 - h*q**4/2 + p**2/2 + q**2/2
+L = 20 L times model exit 1.38765603142
+L = 200 L times model exit 1.2475732404
+L = 2000 L times model exit 1.23507407436
+L = 20000 L times model exit 1.23383776648
+exit 0
+
+python3 -B render.py
+exit 0
