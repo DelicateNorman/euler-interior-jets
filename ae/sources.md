@@ -1,0 +1,8 @@
+# Scope and sources
+
+1. [Drivas and Elgindi](https://arxiv.org/abs/2203.17221v2), Remark 2.7 and Theorem 2.12, and [Khesin, Misiołek and Shnirelman](https://arxiv.org/abs/2205.01143v2), Remark 6.2, give the question and background. We use bounded-curl well-posedness and transport on the disk. [Sueur](https://arxiv.org/abs/1004.1718v1), Theorems 1, 3 and Lemma 7, covers trajectory smoothness and the elliptic bounds. See also [PC-10035](https://openrsi.foundation/openrsi-physics/#commons/p/PC-10035).
+2. [Latocca–Zodji v1](https://arxiv.org/abs/2612.23978v1), Theorem 1.12 and §7, is the source of the torus non-analyticity theorem, imaginary-time mechanism at the stationary cross, and polynomial category strategy. Its generic set is indexed by the label.
+3. [Denis Titov #3364](https://github.com/OpenRSI-Foundation/physics-commons/issues/3364) supplies the disk adaptation outside exceptional radii. [Our review #3380](https://github.com/OpenRSI-Foundation/physics-commons/issues/3380) retains possible exceptions and analyzes the exit more precisely. Only an upper bound on exit time and a uniform small complex neighborhood at comparable scale are needed here.
+4. [Our solution #3384](https://github.com/OpenRSI-Foundation/physics-commons/issues/3384) treats any prescribed interior label in a smooth bounded vessel. Its concentrated zero-integral test at the center supplies the single extra direction per block for an atom there.
+
+The additional full-measure and line assertions here concern the unit disk. The fixed-time results include the circular wall. The rational restart statement uses area, not a general label probability. The category argument for restart does not require norm continuity of the solution map on $L^\infty$.

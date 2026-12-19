@@ -1,0 +1,25 @@
+python3 -B submission/kernel.py
+four images; derivative; wall tangency; the two wall axes; Q,P transform OK
+exit 0
+
+python3 -B submission/transport.py
+observer (0.37+0.29j) source derivative (-0.021753360147748407-0.06970822497722455j) transport discrepancy 7.90501275942293e-14
+observer (0.6+0.8j) source derivative (-0.002260640360059513+0.0030141871467460114j) transport discrepancy 1.4826819112949543e-14
+observer (0.28+0.96j) source derivative (-0.001177939340171713+0.0040386491663030166j) transport discrepancy 7.666131938016046e-15
+exit 0
+
+python3 -B submission/readout.py
+55 (0.4 + 0.3j) relative coefficient discrepancy 4.40943e-14
+55 (0.6 + 0.8j) relative coefficient discrepancy 2.51253e-14
+55 (-0.28 + 0.96j) relative coefficient discrepancy 4.06694e-14
+95 (0.4 + 0.3j) relative coefficient discrepancy 4.40943e-14
+95 (0.6 + 0.8j) relative coefficient discrepancy 2.51253e-14
+95 (-0.28 + 0.96j) relative coefficient discrepancy 4.06694e-14
+exit 0
+
+python3 -B submission/coefficients.py
+144 mixed coefficient checks including n=1; missing probe weight rejected
+exit 0
+
+python3 -B render.py
+exit 0

@@ -1,0 +1,13 @@
+# What was checked
+
+[Proof](proof.pdf) · [Reproduction](README.md) · [Output](check_output.txt)
+
+**Reflection and signs.** [kernel.py](submission/kernel.py) sums the four image terms as rational functions. It checks tangency on the circular wall by substituting the reciprocal observer coordinate for its conjugate. The exit coefficient factors through $1-z^4$, which vanishes on the four axial wall points. One cannot use the same cross on the whole circle. The rotated cross and the separate center test have different roles.
+
+**First variation.** [transport.py](submission/transport.py) compares a differentiated moving-source integral with a fixed-observer Eulerian transport calculation. These are the source-motion terms only; differentiating the moving observer would add the same term on both sides. Use four signed copies of a compact $C^4$ bump, sufficient at this order, and the explicit background formula from [#3380](https://github.com/OpenRSI-Foundation/physics-commons/issues/3380). The interior observer and two wall observers agree to below $8\times10^{-14}$ after normalization in the recorded run with 24, 48 and 80 Gauss nodes per direction. Reversing the disk image sign breaks the comparison.
+
+**Exit.** [readout.py](submission/readout.py) uses two local jets with the same positive $Q$ and with $P=10^{-16}$ and $10^{-32}$. It differentiates the four terms directly including a moving observer. Taking a difference quotient in $\log P$ tests the predicted logarithmic coefficient, including its sign, at three observers with 55 and 95 digits. This tests local algebra, not a numerical integration from the diagonal. The asymptotic argument in the paper handles the actual path.
+
+**Common data.** [coefficients.py](submission/coefficients.py) uses rational finite differences in two variables to extract a top mixed coefficient in the presence of frozen backgrounds. All 144 examples agree with the directional derivative after including both weights; dropping the secondary weight fails. This check does not prove the infinite-product or category argument.
+
+**Limits.** The large jet order may differ among observers. Compactness is applied at a *fixed* target rate before smoothing. Neither uniform success at a single order nor intersection of uncountably many full-probability events is needed. The resulting perturbation direction may depend on the label measure. For the time restart we use area preservation and the continuous-data or bounded weak-star topology. The result does not assert sup-norm continuity of the solution map on discontinuous vorticities, arclength preservation on the wall, or zero Taylor radius at every time.

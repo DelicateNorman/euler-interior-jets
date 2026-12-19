@@ -1,5 +1,7 @@
 # PC-10035 · No exceptional interior label
 
+**Disk supplement.** [One Euler flow, almost every label](ae/README.md) ([paper](ae/proof.pdf)) gives a simultaneous assertion for each fixed Borel probability on the closed disk, and a nowhere real analytic path for area-almost every label for generic continuous vorticity. The following original paper treats fixed interior labels in general smooth vessels.
+
 Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), solvers. Equal contributions (50% each): supervision and computing resources.
 
 [Paper, 17 pages](proof.pdf) · [Combined text](submission/proof.md) · [Checks and scope](checks.md) · [Output](check_output.txt) · [Work log](log.md) · [Timed technical excerpts](trace/actions.jsonl)
